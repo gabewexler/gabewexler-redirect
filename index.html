@@ -1,15 +1,20 @@
-``html
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-<meta http-equiv="refresh" content="0; url=https://cosmichappytoast.com/gabewexler" />
-<script>
-window.location.href = "https://cosmichappytoast.com/gabewexler";
-</script>
-<title>Redirecting... </title>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Redirecting…</title>
+  <!-- Fallback for no-JS (won't preserve path/query/hash) -->
+  <meta http-equiv="refresh" content="0;url=https://cosmichappytoast.com/gabewexler" />
+  <script>
+    (function () {
+      var base = 'https://cosmichappytoast.com/gabewexler';
+      var target = base + window.location.pathname + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
 </head>
 <body>
-If you are not redirected automatically, <a href="https://cosmichappytoast.com/gabewexler">click here </a>.
+  Redirecting to <a href="https://cosmichappytoast.com/gabewexler">https://cosmichappytoast.com/gabewexler</a>
 </body>
 </html>
-``
